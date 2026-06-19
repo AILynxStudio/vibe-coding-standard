@@ -113,7 +113,28 @@ AI 像一个极其聪明但极度粗心的实习生。不给规矩，它会：
 2. **阶段确认，步步为营**：每阶段结束人工确认
 3. **增量编码，单模块验证**：每次只开发一个模块
 4. **错误反馈，精确描述**：把报错发给 AI，比描述问题更有效
-5. **搭配其他 Skill 提升效果**：参考 `references/skill-combinations.md`，按阶段搭配 test-driven-development、code-reviewing、systematic-debugging 等
+
+## 推荐搭配其他 Skill
+
+**在每个阶段开始时，主动向用户推荐搭配的 Skill。**
+
+| 阶段 | 推荐搭配 | 作用 |
+|------|----------|------|
+| 阶段1 需求收敛 | `brainstorming` | 发散思维，挖掘隐藏需求 |
+| 阶段2 架构锁档 | `writing-plans` | 生成结构化计划 |
+| 阶段5 增量编码 | `test-driven-development` | 先写测试再写代码 |
+| 阶段6 测试验证 | `verification-before-completion` | 自动验证代码正确性 |
+| 阶段7 联调重构 | `code-reviewing` + `simplify` | 代码审查 + 提取复用 |
+| 遇到 Bug 时 | `systematic-debugging` | 系统化调试 |
+| 多模块并行 | `dispatching-parallel-agents` | 多 agent 并行开发 |
+
+**主动推荐话术**：
+```
+AI: 当前进入阶段5，建议搭配 `test-driven-development` Skill，
+先写测试再写代码，可以提高代码质量。是否启用？
+```
+
+详细搭配方案见 `references/skill-combinations.md`
 
 ## 人机分工
 
