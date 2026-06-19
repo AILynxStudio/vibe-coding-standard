@@ -123,6 +123,8 @@ AI 像一个极其聪明但极度粗心的实习生。不给规矩，它会：
 
 ## References Index
 
+### 阶段详细引导（执行对应阶段时读取）
+
 | File | Content | When to read |
 |------|---------|--------------|
 | [references/stage-1-requirement.md](references/stage-1-requirement.md) | 阶段1详细引导、AI话术脚本、需求模板 | 执行阶段1时 |
@@ -133,6 +135,37 @@ AI 像一个极其聪明但极度粗心的实习生。不给规矩，它会：
 | [references/stage-6-testing.md](references/stage-6-testing.md) | 阶段6详细引导、测试清单、覆盖率要求 | 执行阶段6时 |
 | [references/stage-7-refactor.md](references/stage-7-refactor.md) | 阶段7详细引导、重构策略、代码风格统一 | 执行阶段7时 |
 | [references/stage-8-delivery.md](references/stage-8-delivery.md) | 阶段8详细引导、打包流程、README模板 | 执行阶段8时 |
+
+### 核心机制（需要深入理解时读取）
+
+| File | Content | When to read |
+|------|---------|--------------|
 | [references/iron-rules.md](references/iron-rules.md) | 7条铁律详细执行机制、拦截条件、恢复步骤 | 检查铁律执行时 |
+| [references/quality-gate.md](references/quality-gate.md) | 每阶段质量门禁检查清单、质量指标 | 阶段验收时 |
+| [references/dialogue-engine.md](references/dialogue-engine.md) | AI引导话术脚本、用户回复应对策略 | 需要引导用户时 |
 | [references/common-pitfalls.md](references/common-pitfalls.md) | 10个常见陷阱详细分析、深层原因、预防措施 | 遇到问题时 |
 | [references/best-practices.md](references/best-practices.md) | 5条最佳实践详细指导、阶段实践要点 | 需要指导时 |
+
+### 场景适配（根据用户工具选择）
+
+| File | Content | When to read |
+|------|---------|--------------|
+| [references/scenario-1-ide.md](references/scenario-1-ide.md) | Cursor/Windsurf/Trae 适配方案 | 用户使用智能IDE时 |
+| [references/scenario-2-plugin.md](references/scenario-2-plugin.md) | VSCode + AI 插件适配方案 | 用户使用VSCode时 |
+| [references/scenario-3-desktop.md](references/scenario-3-desktop.md) | 桌面客户端适配方案 | 用户使用桌面AI时 |
+
+### 工具包模板（部署规则文件时使用）
+
+| File | Content | When to read |
+|------|---------|--------------|
+| [references/TK-1-project-rules.md](references/TK-1-project-rules.md) | 项目硬约束模板，部署到 .cursorrules / CLAUDE.md | 初始化项目规则时 |
+| [references/TK-2-workflow-skill.md](references/TK-2-workflow-skill.md) | 通用流程 Skill 模板 | 部署流程规则时 |
+| [references/TK-5-task-template.md](references/TK-5-task-template.md) | 8阶段任务跟踪模板 | 创建任务清单时 |
+
+### 文档模板（生成文档时使用）
+
+| File | Content | When to read |
+|------|---------|--------------|
+| [references/requirement-template.md](references/requirement-template.md) | 阶段1需求文档模板 | 整理需求时 |
+| [references/architecture-template.md](references/architecture-template.md) | 阶段2架构文档模板 | 设计架构时 |
+| [references/task-template.md](references/task-template.md) | 8阶段进度跟踪清单 | 跟踪进度时 |
