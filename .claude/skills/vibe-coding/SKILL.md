@@ -141,10 +141,13 @@ AI 像一个极其聪明但极度粗心的实习生。不给规矩，它会：
 | File | Content | When to read |
 |------|---------|--------------|
 | [references/iron-rules.md](references/iron-rules.md) | 7条铁律详细执行机制、拦截条件、恢复步骤 | 检查铁律执行时 |
+| [references/rule-enforcement.md](references/rule-enforcement.md) | 铁律执行矩阵、严重程度、启用/禁用配置 | 配置铁律时 |
+| [references/audit-mechanism.md](references/audit-mechanism.md) | Git审计、Task模板、CI门禁 | 设置审计时 |
 | [references/quality-gate.md](references/quality-gate.md) | 每阶段质量门禁检查清单、质量指标 | 阶段验收时 |
 | [references/dialogue-engine.md](references/dialogue-engine.md) | AI引导话术脚本、用户回复应对策略 | 需要引导用户时 |
 | [references/common-pitfalls.md](references/common-pitfalls.md) | 10个常见陷阱详细分析、深层原因、预防措施 | 遇到问题时 |
 | [references/best-practices.md](references/best-practices.md) | 5条最佳实践详细指导、阶段实践要点 | 需要指导时 |
+| [references/case-insights.md](references/case-insights.md) | 8条案例实战经验、隐性知识 | 参考案例时 |
 
 ### 场景适配（根据用户工具选择）
 
@@ -153,6 +156,10 @@ AI 像一个极其聪明但极度粗心的实习生。不给规矩，它会：
 | [references/scenario-1-ide.md](references/scenario-1-ide.md) | Cursor/Windsurf/Trae 适配方案 | 用户使用智能IDE时 |
 | [references/scenario-2-plugin.md](references/scenario-2-plugin.md) | VSCode + AI 插件适配方案 | 用户使用VSCode时 |
 | [references/scenario-3-desktop.md](references/scenario-3-desktop.md) | 桌面客户端适配方案 | 用户使用桌面AI时 |
+| [references/scenario-4-lowcode.md](references/scenario-4-lowcode.md) | Dify/Coze 低代码平台适配 | 用户使用低代码时 |
+| [references/scenario-5-nocode.md](references/scenario-5-nocode.md) | v0/Bolt.new 无代码生成适配 | 用户使用无代码时 |
+| [references/scenario-6-multiagent.md](references/scenario-6-multiagent.md) | AutoGen/AgentStack 多智能体适配 | 用户使用多智能体时 |
+| [references/scenario-7-enterprise.md](references/scenario-7-enterprise.md) | Sourcegraph Cody 企业级适配 | 企业级项目时 |
 
 ### 工具包模板（部署规则文件时使用）
 
@@ -160,7 +167,13 @@ AI 像一个极其聪明但极度粗心的实习生。不给规矩，它会：
 |------|---------|--------------|
 | [references/TK-1-project-rules.md](references/TK-1-project-rules.md) | 项目硬约束模板，部署到 .cursorrules / CLAUDE.md | 初始化项目规则时 |
 | [references/TK-2-workflow-skill.md](references/TK-2-workflow-skill.md) | 通用流程 Skill 模板 | 部署流程规则时 |
+| [references/TK-3-web-llm-prompt.md](references/TK-3-web-llm-prompt.md) | 网页大模型提示词（咨询模式） | 网页版AI时 |
+| [references/TK-4-desktop-prompt.md](references/TK-4-desktop-prompt.md) | 桌面客户端提示词（编码模式） | 桌面AI时 |
 | [references/TK-5-task-template.md](references/TK-5-task-template.md) | 8阶段任务跟踪模板 | 创建任务清单时 |
+| [references/TK-6-agent-workflow.md](references/TK-6-agent-workflow.md) | 低代码Agent工作流 | Dify/Coze时 |
+| [references/TK-7-multi-agent-setup.md](references/TK-7-multi-agent-setup.md) | 多智能体指令集 | AutoGen时 |
+| [references/toolkit-combinations.md](references/toolkit-combinations.md) | 场景到工具包映射、版本管理 | 选择工具包时 |
+| [references/toolkit-dependencies.md](references/toolkit-dependencies.md) | TK-1~TK-7 依赖图、优先级 | 理解工具包关系时 |
 
 ### 文档模板（生成文档时使用）
 
@@ -169,3 +182,10 @@ AI 像一个极其聪明但极度粗心的实习生。不给规矩，它会：
 | [references/requirement-template.md](references/requirement-template.md) | 阶段1需求文档模板 | 整理需求时 |
 | [references/architecture-template.md](references/architecture-template.md) | 阶段2架构文档模板 | 设计架构时 |
 | [references/task-template.md](references/task-template.md) | 8阶段进度跟踪清单 | 跟踪进度时 |
+
+### 实战案例（学习参考）
+
+| File | Content | When to read |
+|------|---------|--------------|
+| [references/case-00-guess-number.md](references/case-00-guess-number.md) | 5分钟入门：猜数字游戏 | 新手学习时 |
+| [references/case-01-v0-homepage.md](references/case-01-v0-homepage.md) | v0一键个人主页 | 参考案例时 |
