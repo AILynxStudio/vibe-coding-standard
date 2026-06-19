@@ -1,5 +1,6 @@
 ---
 name: vibe-coding
+version: 1.0.0
 description: >
   Use when starting a new software project, when the user wants to follow a structured
   development process, or when the user mentions "Vibe Coding", "工业级开发", "8阶段流程",
