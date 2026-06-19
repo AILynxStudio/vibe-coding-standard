@@ -189,3 +189,9 @@ AI 像一个极其聪明但极度粗心的实习生。不给规矩，它会：
 |------|---------|--------------|
 | [references/case-00-guess-number.md](references/case-00-guess-number.md) | 5分钟入门：猜数字游戏 | 新手学习时 |
 | [references/case-01-v0-homepage.md](references/case-01-v0-homepage.md) | v0一键个人主页 | 参考案例时 |
+
+### 搭配指南（与其他 Skill 配合）
+
+| File | Content | When to read |
+|------|---------|--------------|
+| [references/skill-combinations.md](references/skill-combinations.md) | 与其他 Skill 搭配手册、按阶段/场景推荐组合 | 想提升效果时 |
