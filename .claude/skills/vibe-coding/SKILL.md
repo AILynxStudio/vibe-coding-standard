@@ -113,6 +113,7 @@ AI 像一个极其聪明但极度粗心的实习生。不给规矩，它会：
 2. **阶段确认，步步为营**：每阶段结束人工确认
 3. **增量编码，单模块验证**：每次只开发一个模块
 4. **错误反馈，精确描述**：把报错发给 AI，比描述问题更有效
+5. **搭配其他 Skill 提升效果**：参考 `references/skill-combinations.md`，按阶段搭配 test-driven-development、code-reviewing、systematic-debugging 等
 
 ## 人机分工
 
